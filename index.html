@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png">
+  <meta name="theme-color" content="#202832">
+  <meta name="description" content="Dedivine Star Kids Schools in Fegge, Onitsha offers Nursery, Primary and Secondary education guided by Intelligence and Integrity.">
+  <title>Dedivine Star Kids Schools | Intelligence and Integrity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #202832;
+      --navy-deep: #202832;
+      --gold: #f2c400;
+      --red: #df2525;
+      --ink: #202832;
+      --body: #4b4b4b;
+      --muted: #6d6d6d;
+      --line: #e5e5e5;
+      --paper: #fff;
+      --soft: #f7f7f7;
+      --font-body: "DM Sans", Arial, sans-serif;
+      --font-heading: "Manrope", Arial, sans-serif;
+      --shadow: 0 16px 42px rgba(0, 0, 0, .09);
+      --content: 1160px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; overflow-x: clip; overscroll-behavior-x: none; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a { color: inherit; }
+    button { color: inherit; }
+    :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+    .container { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
+    .section { padding: 88px 0; }
+    .section--soft { background: var(--soft); }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--navy);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: var(--font-heading); }
+    h2 { margin-bottom: 14px; color: var(--navy-deep); font-size: clamp(2rem, 4vw, 3rem); line-height: 1.13; letter-spacing: -.045em; }
+    h3 { color: var(--navy-deep); }
+    .section-heading { max-width: 700px; margin-bottom: 38px; }
+    .section-heading > p { margin: 0; color: var(--body); }
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 21px;
+      border: 2px solid transparent;
+      border-radius: 9px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 700;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none;
+      transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+      cursor: pointer;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--navy-deep); }
+    .button--gold { background: var(--gold); border-color: var(--gold); color: var(--navy-deep); }
+    .button--gold:hover { background: #ffda36; border-color: #ffda36; color: var(--navy-deep); }
+    .button--outline { background: transparent; border-color: rgba(255,255,255,.75); color: white; }
+    .button--outline:hover { background: white; color: var(--navy); }
+
+    /* Header and dropdowns */
+    .site-header {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .header-inner { position: relative; min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; min-width: 0; align-items: center; gap: 11px; text-decoration: none; }
+    .brand img { width: 52px; height: 52px; flex: 0 0 52px; border-radius: 50%; object-fit: cover; }
+    .brand-copy { min-width: 0; }
+    .brand-name { display: block; color: var(--red); font: 800 .96rem/1.15 var(--font-heading); letter-spacing: .025em; text-transform: uppercase; }
+    .brand-motto { display: block; margin-top: 4px; color: var(--muted); font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .desktop-nav { display: flex; align-items: center; gap: 3px; }
+    .desktop-nav > a, .nav-trigger {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 10px;
+      border: 0;
+      border-radius: 7px;
+      background: transparent;
+      color: #202832;
+      font: 500 .98rem/1.3 "Inter", var(--font-body);
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .desktop-nav > a:first-child, .desktop-nav > a:hover, .nav-trigger:hover, .nav-trigger[aria-expanded="true"] { color: var(--red); }
+    .dropdown { position: relative; }
+    .dropdown-arrow { display: inline-block; font-size: .7rem; transition: transform .18s ease; }
+    .nav-trigger[aria-expanded="true"] .dropdown-arrow { transform: rotate(180deg); }
+    .dropdown-menu {
+      position: absolute;
+      z-index: 25;
+      top: 100%;
+      left: 0;
+      display: none;
+      width: 236px;
+      padding: 8px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .dropdown:hover .dropdown-menu, .dropdown:focus-within .dropdown-menu, .dropdown.is-open .dropdown-menu { display: block; }
+    .dropdown-menu a { display: block; padding: 10px 12px; border-radius: 7px; color: var(--body); font-size: .9rem; font-weight: 600; text-decoration: none; }
+    .dropdown-menu a:hover { background: var(--soft); color: var(--navy); }
+    .header-actions { display: flex; flex: 0 0 auto; align-items: center; gap: 20px; }
+    .header-search {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      place-items: center;
+      border: 0;
+      background: var(--red);
+      color: white;
+      cursor: pointer;
+    }
+    .header-search svg { width: 18px; height: 18px; }
+    .search-panel {
+      position: absolute;
+      z-index: 30;
+      top: calc(100% + 8px);
+      right: 0;
+      display: flex;
+      width: min(390px, calc(100vw - 32px));
+      gap: 8px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .search-panel[hidden] { display: none; }
+    .search-panel input { width: 100%; min-width: 0; padding: 9px 11px; border: 1px solid var(--line); }
+    .search-panel button { padding: 9px 13px; border: 0; background: var(--red); color: white; font-weight: 700; cursor: pointer; }
+    .header-cta { min-height: 44px; padding: 10px 17px; border-radius: 0; background: var(--red); font-size: .9rem; white-space: nowrap; }
+    .header-cta:hover { background: #b91c1c; }
+    .menu-toggle, .mobile-panel { display: none; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: clamp(560px, calc(100svh - 78px), 760px);
+      align-items: center;
+      padding: 70px 0 78px;
+      background-color: #fbfbfb;
+    }
+    .hero::after { position: absolute; z-index: 1; inset: 0; background: linear-gradient(90deg, rgba(255,255,255,.97) 0%, rgba(255,255,255,.92) 38%, rgba(255,255,255,.75) 61%, rgba(255,255,255,.38) 100%), linear-gradient(0deg, rgba(255,255,255,.18), rgba(255,255,255,.08)); content: ""; pointer-events: none; }
+    .hero-slideshow { position: absolute; inset: 0; }
+    .hero-slideshow { overflow: hidden; }
+    .hero-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 44%; opacity: 0; transition: opacity 1.2s ease; }
+    .hero-slide.is-active { opacity: 1; }
+    .hero .container { position: relative; z-index: 2; width: min(1256px, calc(100% - 108px)); }
+    .hero-grid { width: auto; }
+    .hero-copy { max-width: 660px; }
+    .hero .eyebrow { font-size: .88rem; letter-spacing: .04em; text-transform: none; }
+    .hero h1 { max-width: 660px; margin: 20px 0 22px; color: #202832; font-size: clamp(2.8rem, 5.3vw, 4.6rem); line-height: 1.02; letter-spacing: -.055em; }
+    .hero h1 em { color: inherit; font-style: normal; }
+    .hero-lead { max-width: 630px; margin-bottom: 27px; color: #4b4b4b; font-size: clamp(1rem, 1.55vw, 1.15rem); line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero .button { border-color: var(--red); border-radius: 3px; background: var(--red); color: white; }
+    .hero .button:hover { border-color: #b91c1c; background: #b91c1c; color: white; }
+    .hero .button--outline { background: transparent; color: var(--red); }
+    .hero .button--outline:hover { background: var(--red); color: white; }
+    .hero-programmes {
+      position: absolute;
+      z-index: 4;
+      right: max(54px, calc((100% - 1256px) / 2));
+      bottom: -82px;
+      display: grid;
+      width: min(570px, 48%);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding: 16px;
+      background: white;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, .12);
+    }
+    .hero-programme { min-width: 0; overflow: hidden; background: white; text-align: center; text-decoration: none; }
+    .hero-programme img { width: 100%; aspect-ratio: 1.18 / 1; object-fit: cover; transition: transform .3s ease; }
+    .hero-programme:hover img { transform: scale(1.04); }
+    .hero-programme span { display: block; padding: 9px 5px; background: var(--red); color: white; font: 700 .95rem/1.3 "Inter", var(--font-body); }
+    .stats-band { padding: 112px 0 60px; background: white; }
+    .stats-band .container { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .stats-band .stat { min-width: 0; padding: 10px 8px; border: 0; background: transparent; text-align: center; }
+    .stats-band .stat strong { display: block; color: #111; font: 400 clamp(2rem, 4vw, 2.8rem)/1.15 var(--font-body); }
+    .stats-band .stat span { display: block; margin-top: 7px; color: #202832; font-size: .9rem; }
+
+    /* About, values, learning and cards */
+    .programme-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .programme-card {
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: white;
+      box-shadow: 0 7px 22px rgba(0, 0, 0, .035);
+    }
+    .programme-card h3 { margin-bottom: 8px; font-size: 1.1rem; line-height: 1.3; }
+    .programme-card p { margin-bottom: 0; color: var(--body); font-size: .93rem; }
+    .programme-section-heading { max-width: none; margin-inline: auto; text-align: center; }
+    .programme-heading-actions { display: flex; justify-content: center; gap: 9px; margin-top: 22px; }
+    .programme-heading-actions .button { border-radius: 3px; background: var(--red); color: white; }
+    .programme-heading-actions .button:hover { background: #b91c1c; }
+    .programme-heading-actions .button--outline { border-color: var(--red); background: white; color: var(--red); }
+    .programme-heading-actions .button--outline:hover { background: var(--red); color: white; }
+    .programme-card { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-content: start; column-gap: 16px; overflow: hidden; padding: 26px; }
+    .programme-mark { width: 40px; height: 40px; grid-column: 1; grid-row: 1 / span 3; border-radius: 50%; object-fit: cover; }
+    .programme-card h3, .programme-card p { grid-column: 2; }
+    .programme-card h3 { margin-bottom: 9px; }
+    .programme-card p { margin-bottom: 12px; }
+    .programme-card .subline { color: var(--navy); font-size: .85rem; font-weight: 700; }
+    .why-section {
+      position: relative;
+      overflow: hidden;
+      background-color: white;
+      background-image:
+        radial-gradient(circle at 10% 16%, rgba(32,40,50,.035) 0 42px, transparent 44px),
+        radial-gradient(circle at 86% 74%, rgba(32,40,50,.028) 0 58px, transparent 60px),
+        linear-gradient(45deg, transparent 49.5%, rgba(32,40,50,.018) 50%, transparent 50.5%);
+      background-size: auto, auto, 230px 230px;
+    }
+    .why-heading { max-width: 760px; margin-inline: auto; text-align: center; }
+    .why-actions { display: flex; justify-content: center; gap: 9px; margin-top: 22px; }
+    .why-actions .button { border-radius: 3px; background: var(--red); color: white; }
+    .why-actions .button:hover { background: #b91c1c; }
+    .why-actions .button--outline { border-color: var(--red); background: white; color: var(--red); }
+    .why-actions .button--outline:hover { background: var(--red); color: white; }
+    .why-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 54px; }
+    .why-card { min-width: 0; text-align: center; }
+    .why-icon { display: block; width: 42px; height: 42px; margin: 0 auto 18px; color: var(--red); }
+    .why-card h3 { margin-bottom: 10px; color: #202832; font-size: 1.22rem; }
+    .why-card p { max-width: 390px; margin: 0 auto; color: var(--body); line-height: 1.75; }
+    .latest-updates {
+      position: relative;
+      overflow: hidden;
+      background-color: white;
+      background-image:
+        radial-gradient(circle at 10% 16%, rgba(32,40,50,.035) 0 42px, transparent 44px),
+        radial-gradient(circle at 86% 74%, rgba(32,40,50,.028) 0 58px, transparent 60px),
+        linear-gradient(45deg, transparent 49.5%, rgba(32,40,50,.018) 50%, transparent 50.5%);
+      background-size: auto, auto, 230px 230px;
+    }
+    .updates-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: clamp(28px, 4vw, 48px); }
+    .updates-carousel { min-width: 0; }
+    .updates-stage { position: relative; overflow: hidden; aspect-ratio: 1.5; background: #f0f0f0; }
+    .updates-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; visibility: hidden; transition: opacity .45s ease, visibility .45s ease; }
+    .updates-slide.is-active { opacity: 1; visibility: visible; }
+    .updates-arrow {
+      position: absolute;
+      z-index: 1;
+      top: 50%;
+      display: grid;
+      width: 42px;
+      height: 48px;
+      place-items: center;
+      border: 0;
+      border-radius: 3px;
+      background: rgba(25, 28, 31, .68);
+      color: white;
+      font-size: 1.7rem;
+      line-height: 1;
+      transform: translateY(-50%);
+      cursor: pointer;
+    }
+    .updates-arrow:hover { background: rgba(25, 28, 31, .9); }
+    .updates-arrow--previous { left: 0; }
+    .updates-arrow--next { right: 0; }
+    .updates-dots { display: flex; justify-content: center; gap: 1px; margin-top: 5px; }
+    .updates-dot { display: grid; width: 25px; height: 30px; place-items: center; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .updates-dot::before { width: 10px; height: 10px; border-radius: 50%; background: #9a9a9a; content: ""; transition: background .2s ease, transform .2s ease; }
+    .updates-dot[aria-current="true"]::before { background: var(--red); transform: scale(1.15); }
+    .updates-copy .eyebrow { color: #5f5f5f; font-size: .9rem; letter-spacing: 0; text-transform: none; }
+    .updates-copy h2 { margin: 7px 0 30px; color: #202832; font-size: clamp(2.2rem, 4vw, 3rem); }
+    .updates-copy p { margin-bottom: 0; color: var(--body); font-size: 1.08rem; line-height: 1.75; }
+    .updates-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
+    .updates-actions .button { min-height: 44px; padding: 10px 16px; border-radius: 3px; background: var(--red); }
+    .updates-actions .button:hover { background: #b91c1c; }
+    .updates-actions .button--outline { border-color: var(--red); background: white; color: var(--red); }
+    .updates-actions .button--outline:hover { background: var(--red); color: white; }
+    .future-section { padding-top: 104px; text-align: center; }
+    .future-heading { max-width: 860px; margin: 0 auto; }
+    .future-heading .eyebrow { color: #5f5f5f; font-size: .9rem; letter-spacing: 0; text-transform: none; }
+    .future-heading h2 { margin-top: 10px; color: #202832; font-size: clamp(2.15rem, 4vw, 3rem); }
+    .future-values { position: relative; margin-top: 52px; }
+    .future-motion-toggle {
+      position: absolute;
+      z-index: 1;
+      top: -38px;
+      right: 4px;
+      display: none;
+      min-height: 32px;
+      padding: 5px 10px;
+      border: 1px solid rgba(32,40,50,.2);
+      border-radius: 3px;
+      background: white;
+      color: var(--navy);
+      font: 600 .75rem/1.2 "Inter", var(--font-body);
+      cursor: pointer;
+    }
+    .future-values.is-enhanced .future-motion-toggle { display: inline-flex; align-items: center; }
+    .future-marquee { overflow-x: auto; scrollbar-width: none; }
+    .future-marquee::-webkit-scrollbar { display: none; }
+    .future-marquee.is-looping { overflow: hidden; }
+    .future-track {
+      display: flex;
+      width: max-content;
+      gap: 32px;
+      padding: 12px 4px 18px;
+      margin: 0;
+      list-style: none;
+    }
+    .future-track.is-looping { animation: future-values-marquee 34s linear infinite; will-change: transform; }
+    .future-marquee:hover .future-track.is-looping,
+    .future-marquee:focus-within .future-track.is-looping,
+    .future-values.is-paused .future-track.is-looping { animation-play-state: paused; }
+    @keyframes future-values-marquee { to { transform: translateX(-50%); } }
+    .future-value {
+      display: grid;
+      flex: 0 0 clamp(130px, 12.5vw, 170px);
+      justify-items: center;
+      gap: 11px;
+      color: #737373;
+    }
+    .future-value-mark { display: grid; width: 78px; height: 78px; place-items: center; color: #737373; }
+    .future-value-mark svg { width: 68px; height: 68px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
+    .future-value strong { color: #515151; font-size: .82rem; line-height: 1.3; }
+    .admissions-opportunities {
+      position: relative;
+      overflow: hidden;
+      background-color: #fbfcff;
+      background-image:
+        radial-gradient(ellipse at 44% 100%, rgba(74,180,255,.32), transparent 36%),
+        radial-gradient(ellipse at 88% 100%, rgba(107,244,221,.27), transparent 30%),
+        radial-gradient(ellipse at 49% 0%, rgba(239,185,238,.3), transparent 37%),
+        radial-gradient(circle at 5% 12%, rgba(32,40,50,.025) 0 48px, transparent 50px),
+        radial-gradient(circle at 95% 78%, rgba(32,40,50,.022) 0 62px, transparent 64px);
+    }
+    .admissions-opportunities-grid { display: grid; grid-template-columns: .95fr 1.05fr; align-items: center; gap: clamp(32px, 6vw, 72px); }
+    .admissions-collage { position: relative; width: 100%; max-width: 540px; aspect-ratio: 1.28; margin-inline: auto; }
+    .admissions-collage::before { position: absolute; z-index: 0; top: 3%; left: 0; width: 31%; height: 34%; background-image: radial-gradient(#999 1.4px, transparent 1.4px); background-size: 15px 15px; content: ""; opacity: .3; }
+    .admissions-photo { position: absolute; display: block; object-fit: cover; }
+    .admissions-photo--main { z-index: 1; top: 15%; left: 8%; width: 80%; height: 65%; border-radius: 9px; box-shadow: 0 18px 38px rgba(0,0,0,.18); }
+    .admissions-photo--detail { z-index: 2; bottom: 8%; left: 14%; width: 29%; height: 34%; border: 5px solid white; border-radius: 3px; box-shadow: 0 8px 20px rgba(0,0,0,.16); }
+    .admissions-photo--round { z-index: 3; top: 3%; right: 7%; width: 27%; aspect-ratio: 1; border: 4px solid var(--gold); border-radius: 50%; box-shadow: 0 8px 20px rgba(0,0,0,.16); }
+    .opportunity-copy { position: relative; z-index: 1; }
+    .opportunity-copy .eyebrow { color: #202832; }
+    .opportunity-copy h2 { max-width: 560px; margin: 10px 0 25px; color: #202832; font-size: clamp(2.35rem, 4vw, 3.2rem); line-height: 1.06; }
+    .opportunity-copy p { max-width: 600px; margin-bottom: 25px; color: var(--body); font-size: 1.08rem; line-height: 1.8; }
+    .opportunity-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .opportunity-actions .button { min-height: 44px; padding: 10px 17px; border-radius: 3px; background: var(--red); }
+    .opportunity-actions .button:hover { background: #b91c1c; }
+    .opportunity-actions .button--outline { border-color: var(--red); background: transparent; color: var(--red); }
+    .opportunity-actions .button--outline:hover { background: var(--red); color: white; }
+    .site-footer { padding: 36px 0 0; background: #202832; color: rgba(255,255,255,.9); }
+    .footer-grid { display: grid; grid-template-columns: 1.9fr .9fr .9fr 1fr; gap: 38px; padding-bottom: 40px; }
+    .footer-school { min-width: 0; }
+    .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; color: white; font: 800 1rem var(--font-heading); }
+    .footer-brand img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+    .site-footer p { max-width: 420px; margin: 0 0 14px; font-size: .92rem; }
+    .site-footer h2 { margin: 0 0 15px; color: white; font: 800 .95rem var(--font-heading); letter-spacing: .04em; text-transform: uppercase; }
+    .footer-contact-details { display: grid; gap: 5px; }
+    .footer-contact-details a { width: fit-content; color: rgba(255,255,255,.84); font-size: .84rem; text-decoration: none; overflow-wrap: anywhere; }
+    .footer-contact-details a:hover { color: var(--gold); }
+    .footer-links { display: grid; gap: 7px; }
+    .footer-links a { width: fit-content; color: rgba(255,255,255,.9); font-size: .95rem; text-decoration: none; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .footer-contact-form input, .footer-contact-form textarea { width: 100%; min-width: 0; min-height: 36px; padding: 8px 10px; border: 1px solid #d5dbe5; border-radius: 2px; background: white; color: var(--ink); font-size: .82rem; }
+    .footer-contact-form textarea { grid-column: 1 / -1; min-height: 58px; resize: vertical; }
+    .footer-contact-form button { grid-column: 1 / -1; justify-self: end; min-height: 38px; padding: 8px 12px; border: 0; border-radius: 3px; background: var(--red); color: white; font-weight: 700; cursor: pointer; }
+    .footer-contact-form button:hover { background: #b91c1c; }
+    .footer-bottom { display: grid; justify-items: center; gap: 4px; padding: 30px 0 36px; border-top: 1px solid rgba(255,255,255,.18); color: rgba(255,255,255,.68); font-size: .84rem; text-align: center; }
+    .footer-bottom p { margin: 0; }
+
+    @media (max-width: 1000px) {
+      .desktop-nav { gap: 0; }
+      .desktop-nav > a, .nav-trigger { padding-inline: 8px; font-size: .84rem; }
+      .header-inner { gap: 12px; }
+      .brand-name { font-size: .9rem; }
+      .brand img { width: 46px; height: 46px; flex-basis: 46px; }
+    }
+    @media (max-width: 1050px) {
+      .container { width: min(var(--content), calc(100% - 40px)); }
+      .header-inner { min-height: 72px; }
+      .desktop-nav, .header-cta, .header-search { display: none; }
+      .menu-toggle {
+        display: inline-grid;
+        width: 46px;
+        height: 46px;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: white;
+        color: var(--navy);
+        cursor: pointer;
+      }
+      .menu-toggle svg { width: 23px; height: 23px; }
+      .mobile-panel {
+        position: fixed;
+        z-index: 40;
+        inset: 0;
+        display: block;
+        overflow: hidden;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .mobile-panel.is-open { visibility: visible; pointer-events: auto; }
+      .mobile-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.52); opacity: 0; transition: opacity .2s ease; }
+      .mobile-panel.is-open .mobile-backdrop { opacity: 1; }
+      .mobile-drawer {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        width: min(390px, 90vw);
+        flex-direction: column;
+        padding: 20px;
+        overflow-y: auto;
+        background: white;
+        box-shadow: -15px 0 40px rgba(0,0,0,.16);
+        transform: translateX(102%);
+        transition: transform .24s ease;
+      }
+      .mobile-panel.is-open .mobile-drawer { transform: translateX(0); }
+      .mobile-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 15px; border-bottom: 1px solid var(--line); }
+      .mobile-drawer-head .brand { min-width: 0; flex: 1 1 0; }
+      .mobile-drawer-head .brand img { width: 42px; height: 42px; flex-basis: 42px; }
+      .mobile-close { display: grid; width: 42px; height: 42px; flex: 0 0 42px; place-items: center; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--navy); font-size: 1.5rem; cursor: pointer; }
+      .mobile-links { display: grid; gap: 4px; padding: 15px 0; }
+      .mobile-links > a, .mobile-links summary { min-height: 46px; display: flex; align-items: center; justify-content: space-between; padding: 10px 11px; border-radius: 8px; color: var(--ink); font-weight: 700; text-decoration: none; cursor: pointer; list-style: none; }
+      .mobile-links > a:hover, .mobile-links summary:hover { background: var(--soft); color: var(--navy); }
+      .mobile-links summary::-webkit-details-marker { display: none; }
+      .mobile-links details[open] summary { color: var(--navy); }
+      .mobile-links details[open] summary::after { transform: rotate(180deg); }
+      .mobile-links summary::after { content: "⌄"; transition: transform .2s ease; }
+      .mobile-submenu { display: grid; gap: 2px; padding: 0 0 6px 12px; }
+      .mobile-submenu a { padding: 9px 11px; border-left: 2px solid var(--gold); color: var(--body); font-size: .92rem; text-decoration: none; }
+      .mobile-admissions { width: 100%; margin-top: auto; }
+      body.menu-open { overflow: hidden; }
+      .hero { min-height: 580px; padding: 58px 0 64px; }
+      .hero-copy { max-width: 650px; }
+      .hero h1 { max-width: 650px; font-size: clamp(2.8rem, 7vw, 4.2rem); }
+      .hero .container { width: calc(100% - 48px); }
+      .hero-programmes { position: relative; right: auto; bottom: auto; width: 100%; margin-top: 32px; }
+      .stats-band { padding: 52px 0; }
+      .programme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+      .updates-grid { grid-template-columns: 1fr 1fr; gap: 26px; }
+      .updates-copy h2 { margin-bottom: 20px; }
+      .updates-copy p { font-size: 1rem; }
+      .future-track { gap: 24px; }
+      .future-value { flex-basis: clamp(130px, 16vw, 170px); }
+      .admissions-opportunities-grid { gap: 28px; }
+      .opportunity-copy h2 { font-size: clamp(2rem, 4.5vw, 2.8rem); }
+      .opportunity-copy p { font-size: 1rem; }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 26px; }
+      .footer-school { grid-column: 1 / -1; }
+    }
+    @media (max-width: 640px) {
+      html { scroll-padding-top: 78px; }
+      body { font-size: 15px; }
+      .container { width: calc(100% - 36px); }
+      .section { padding: 64px 0; }
+      .header-inner { min-height: 68px; }
+      .brand { gap: 8px; }
+      .brand img { width: 42px; height: 42px; flex-basis: 42px; }
+      .brand-name { max-width: 205px; font-size: .86rem; }
+      .brand-motto { font-size: .55rem; }
+      .hero {
+        min-height: 0;
+        padding: 54px 0 38px;
+      }
+      .hero::after { background: linear-gradient(90deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.9) 65%, rgba(255,255,255,.72) 100%); }
+      .hero-slide { object-position: 60% center; }
+      .hero .container { width: calc(100% - 36px); }
+      .hero h1 { margin: 16px 0 18px; font-size: clamp(2.65rem, 10.6vw, 3.7rem); }
+      .hero-lead { font-size: 1rem; line-height: 1.7; }
+      .hero-actions { gap: 10px; }
+      .hero-actions .button { min-height: 48px; padding-inline: 16px; }
+      .hero-programmes { gap: 8px; margin-top: 27px; padding: 9px; }
+      .hero-programme img { aspect-ratio: 1 / 1; }
+      .hero-programme span { padding: 8px 3px; font-size: .77rem; }
+      .stats-band { padding: 36px 0 42px; }
+      .stats-band .container { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 8px; }
+      .stats-band .stat strong { font-size: 2rem; }
+      .stats-band .stat span { font-size: .78rem; }
+      .programme-heading-actions { margin-top: 18px; }
+      .programme-card { grid-template-columns: 36px minmax(0, 1fr); gap: 12px; padding: 20px; }
+      .programme-mark { width: 34px; height: 34px; }
+      .why-grid { grid-template-columns: 1fr; gap: 30px; margin-top: 38px; }
+      .why-card p { max-width: 460px; }
+      .updates-grid { grid-template-columns: 1fr; gap: 26px; }
+      .updates-copy h2 { margin-bottom: 16px; }
+      .updates-copy p { font-size: 1rem; }
+      .updates-actions { margin-top: 22px; }
+      .future-section { padding-top: 68px; }
+      .future-values { margin-top: 30px; }
+      .future-motion-toggle { top: -30px; right: 0; }
+      .future-track { gap: 14px; }
+      .future-value { flex-basis: 130px; }
+      .future-value-mark { width: 64px; height: 64px; }
+      .future-value-mark svg { width: 56px; height: 56px; }
+      .admissions-opportunities-grid { grid-template-columns: 1fr; gap: 24px; }
+      .admissions-collage { max-width: 460px; }
+      .opportunity-copy h2 { margin-bottom: 16px; }
+      .opportunity-copy p { margin-bottom: 20px; }
+      .section-heading { margin-bottom: 28px; }
+      .programme-grid { grid-template-columns: 1fr; gap: 12px; }
+      .programme-card { padding: 21px; }
+      .footer-grid { gap: 27px 18px; }
+      .footer-grid > div:last-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 370px) {
+      .container { width: calc(100% - 28px); }
+      .hero .container { width: calc(100% - 28px); }
+      .brand-name { max-width: 160px; font-size: .8rem; }
+      .brand-motto { font-size: .5rem; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-school, .footer-grid > div:last-child { grid-column: auto; }
+      .footer-contact-form { grid-template-columns: 1fr; }
+      .footer-contact-form textarea, .footer-contact-form button { grid-column: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .future-track.is-looping { animation: none !important; }
+      .future-value[aria-hidden="true"] { display: none; }
+      .future-marquee.is-looping { overflow: visible; }
+      .future-track.is-looping { display: grid; width: 100%; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 18px; }
+      .future-motion-toggle { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Dedivine Star Kids Schools home">
+        <img src="images/logo.jpg" alt="Dedivine Star Kids Schools crest">
+        <span class="brand-copy">
+          <span class="brand-name">Dedivine Star Kids Schools</span>
+          <span class="brand-motto">Intelligence and Integrity</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About Us</a>
+        <div class="dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true">Schools <span class="dropdown-arrow" aria-hidden="true">▾</span></button>
+          <div class="dropdown-menu">
+            <a href="schools.html#campuses">Campuses</a>
+            <a href="schools.html#programs">Programs</a>
+            <a href="schools.html#school-fees">School Fees</a>
+            <a href="schools.html#school-life">School Life</a>
+          </div>
+        </div>
+        <a href="academics.html">Academics</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-search" type="button" aria-label="Open site search" aria-expanded="false" aria-controls="site-search-panel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path stroke-linecap="round" d="m15.5 15.5 4 4"></path></svg>
+        </button>
+        <a class="button header-cta" href="admissions.html">Admissions <span aria-hidden="true">→</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+      <form class="search-panel" id="site-search-panel" hidden>
+        <label class="sr-only" for="site-search-input">Search this website</label>
+        <input id="site-search-input" type="search" placeholder="Search this website" required>
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <div class="mobile-panel" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-backdrop" data-close-menu></div>
+    <nav class="mobile-drawer" aria-label="Mobile navigation">
+      <div class="mobile-drawer-head">
+        <a class="brand" href="index.html" data-menu-link>
+          <img src="images/logo.jpg" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">Dedivine Star Kids Schools</span>
+            <span class="brand-motto">Intelligence and Integrity</span>
+          </span>
+        </a>
+        <button class="mobile-close" type="button" aria-label="Close navigation menu" data-close-menu>×</button>
+      </div>
+      <div class="mobile-links">
+        <a href="index.html" aria-current="page" data-menu-link>Home</a>
+        <a href="about.html" data-menu-link>About Us</a>
+        <details>
+          <summary>Schools</summary>
+          <div class="mobile-submenu">
+            <a href="schools.html#campuses" data-menu-link>Campuses</a>
+            <a href="schools.html#programs" data-menu-link>Programs</a>
+            <a href="schools.html#school-fees" data-menu-link>School Fees</a>
+            <a href="schools.html#school-life" data-menu-link>School Life</a>
+          </div>
+        </details>
+        <a href="academics.html" data-menu-link>Academics</a>
+        <a href="gallery.html" data-menu-link>Gallery</a>
+        <a href="contact.html" data-menu-link>Contact Us</a>
+      </div>
+      <a class="button mobile-admissions" href="admissions.html" data-menu-link>Admissions <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-slideshow" aria-hidden="true">
+        <img class="hero-slide is-active" src="images/573063181_1369175018245303_5389915948680357779_n.jpg" alt="">
+        <img class="hero-slide" src="images/573072959_1369174551578683_8968415032215771640_n.jpg" alt="">
+        <img class="hero-slide" src="images/656647045_1488573469638790_4795012059958864705_n.jpg" alt="">
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Home of Creativity and Innovation</span>
+          <h1>Welcome to Dedivine Star Kids Schools</h1>
+          <p class="hero-lead">An educational institution committed to academic excellence, character development, creative thinking and the holistic growth of every child. From Nursery through Primary to Secondary, we nurture young minds and prepare learners for a future of possibilities.</p>
+          <div class="hero-actions">
+            <a class="button" href="#programmes">Explore our school</a>
+            <a class="button button--outline" href="#admissions-opportunities">Enrol your child</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-programmes" aria-label="Explore our educational programmes">
+        <a class="hero-programme" href="#nursery-programme">
+          <img src="images/FB-IMG-1796926634621.jpg" alt="" aria-hidden="true">
+          <span>Nursery</span>
+        </a>
+        <a class="hero-programme" href="#primary-programme">
+          <img src="images/847835281_1667581371737998_6445883013611473447_n.jpg" alt="" aria-hidden="true">
+          <span>Primary</span>
+        </a>
+        <a class="hero-programme" href="#secondary-programme">
+          <img src="images/573072959_1369174551578683_8968415032215771640_n.jpg" alt="" aria-hidden="true">
+          <span>Secondary</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Dedivine Star at a glance">
+      <div class="container">
+        <div class="stat"><strong>500+</strong><span>Pupils and students taught</span></div>
+        <div class="stat"><strong>10+</strong><span>Years of educational experience</span></div>
+        <div class="stat"><strong>3</strong><span>Educational levels</span></div>
+        <div class="stat"><strong>1</strong><span>Commitment to Intelligence and Integrity</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="programmes">
+      <div class="container">
+        <div class="section-heading programme-section-heading">
+          <span class="eyebrow">Explore Dedivine Star Kids Schools</span>
+          <h2>Our Programmes</h2>
+          <div class="programme-heading-actions">
+            <a class="button" href="#why-choose-us">About</a>
+            <a class="button button--outline" href="#latest-updates">Gallery</a>
+          </div>
+        </div>
+        <div class="programme-grid">
+          <article class="programme-card" id="nursery-programme">
+            <img class="programme-mark" src="images/logo.jpg" alt="" aria-hidden="true">
+            <h3>Nursery Education</h3>
+            <p>We introduce young children to learning through age-appropriate activities, guided instruction and play in a supportive environment.</p>
+            <p class="subline">Early literacy · Numeracy · Communication</p>
+          </article>
+          <article class="programme-card" id="primary-programme">
+            <img class="programme-mark" src="images/logo.jpg" alt="" aria-hidden="true">
+            <h3>Primary Education</h3>
+            <p>Pupils build strong foundations in literacy, numeracy, science, communication, creativity and problem-solving.</p>
+            <p class="subline">Knowledge · Character · Confidence</p>
+          </article>
+          <article class="programme-card" id="secondary-programme">
+            <img class="programme-mark" src="images/logo.jpg" alt="" aria-hidden="true">
+            <h3>Secondary Education</h3>
+            <p>Students strengthen their academic skills, critical thinking, independent learning, leadership and personal responsibility.</p>
+            <p class="subline">Academic growth · Leadership · Responsibility</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section" id="why-choose-us">
+      <div class="container">
+        <div class="section-heading why-heading">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2>The Dedivine Star Difference</h2>
+          <div class="why-actions">
+            <a class="button" href="#programmes">Academics</a>
+            <a class="button button--outline" href="#latest-updates">School Experience</a>
+          </div>
+        </div>
+        <div class="why-grid">
+          <article class="why-card">
+            <svg class="why-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 17.5 24 8l18 9.5L24 27 6 17.5Z"></path>
+              <path d="M13 21.5v10c6.5 5.3 15.5 5.3 22 0v-10M42 18v12"></path>
+            </svg>
+            <h3>Academic Development</h3>
+            <p>Our dedicated educators encourage active participation, curiosity and meaningful learning, building a strong foundation for every learner.</p>
+          </article>
+          <article class="why-card">
+            <svg class="why-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M24 5.5 39 11v11.2c0 9.2-6 16.8-15 20.3-9-3.5-15-11.1-15-20.3V11l15-5.5Z"></path>
+              <path d="m17 24 4.5 4.5L31.5 18"></path>
+            </svg>
+            <h3>Character and Confidence</h3>
+            <p>Integrity, discipline, respect and responsibility shape our school culture. We help children grow in confidence and self-reliance.</p>
+          </article>
+          <article class="why-card">
+            <svg class="why-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 37H8a3 3 0 0 1-3-3V18a3 3 0 0 1 3-3h10"></path>
+              <path d="M30 15h10a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H30"></path>
+              <path d="M17 11a7 7 0 0 1 14 0v26a7 7 0 0 1-14 0V11Z"></path>
+              <path d="M21 21h6m-6 7h6"></path>
+            </svg>
+            <h3>Creativity and Partnership</h3>
+            <p>As the Home of Creativity and Innovation, we encourage learners to explore ideas and solve problems alongside supportive partnerships with families.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section latest-updates" id="latest-updates">
+      <div class="container updates-grid">
+        <div class="updates-carousel" id="updates-carousel" role="region" aria-roledescription="carousel" aria-label="Scenes from school life">
+          <div class="updates-stage">
+            <img class="updates-slide is-active" src="images/573063181_1369175018245303_5389915948680357779_n.jpg" alt="Pupils sharing a moment together at school" aria-hidden="false" loading="lazy">
+            <img class="updates-slide" src="images/573072959_1369174551578683_8968415032215771640_n.jpg" alt="Learners celebrating a school event" aria-hidden="true" loading="lazy">
+            <img class="updates-slide" src="images/FB-IMG-1796926340497.jpg" alt="Pupils participating in a group learning activity" aria-hidden="true" loading="lazy">
+            <img class="updates-slide" src="images/FB-IMG-1796926474966.jpg" alt="School children taking part in a creative activity" aria-hidden="true" loading="lazy">
+            <img class="updates-slide" src="images/FB-IMG-1796926531218.jpg" alt="Students enjoying a school activity together" aria-hidden="true" loading="lazy">
+            <img class="updates-slide" src="images/FB-IMG-1796926680885.jpg" alt="A moment from life at Dedivine Star Kids Schools" aria-hidden="true" loading="lazy">
+            <img class="updates-slide" src="images/574034320_1369174954911976_5965972961967112656_n.jpg" alt="Dedivine Star learners at school" aria-hidden="true" loading="lazy">
+            <button class="updates-arrow updates-arrow--previous" type="button" aria-label="Show previous school photo">‹</button>
+            <button class="updates-arrow updates-arrow--next" type="button" aria-label="Show next school photo">›</button>
+          </div>
+          <div class="updates-dots" role="group" aria-label="Choose a school photo">
+            <button class="updates-dot" type="button" aria-label="Show photo 1 of 7" aria-current="true"></button>
+            <button class="updates-dot" type="button" aria-label="Show photo 2 of 7" aria-current="false"></button>
+            <button class="updates-dot" type="button" aria-label="Show photo 3 of 7" aria-current="false"></button>
+            <button class="updates-dot" type="button" aria-label="Show photo 4 of 7" aria-current="false"></button>
+            <button class="updates-dot" type="button" aria-label="Show photo 5 of 7" aria-current="false"></button>
+            <button class="updates-dot" type="button" aria-label="Show photo 6 of 7" aria-current="false"></button>
+            <button class="updates-dot" type="button" aria-label="Show photo 7 of 7" aria-current="false"></button>
+          </div>
+        </div>
+        <div class="updates-copy">
+          <span class="eyebrow">Stay in Touch</span>
+          <h2>Latest Updates</h2>
+          <p>We value open communication and partnerships with families. Whether you have a question, need information about our Nursery, Primary or Secondary programmes, or wish to schedule a visit, get in touch with us. Browse the slider for a glimpse of school life and contact the school for current information.</p>
+          <div class="updates-actions">
+            <a class="button" href="#admissions-opportunities">Admissions</a>
+            <a class="button button--outline" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section future-section" id="our-future">
+      <div class="container">
+        <div class="future-heading">
+          <span class="eyebrow">Where our values lead</span>
+          <h2>Raising Creative, Self-Reliant Learners for the Future</h2>
+        </div>
+        <div class="future-values" role="region" aria-label="Values that guide our school">
+          <button class="future-motion-toggle" type="button" aria-pressed="false">Pause motion</button>
+          <div class="future-marquee" tabindex="0" aria-label="School values">
+            <ul class="future-track">
+            <li class="future-value">
+              <span class="future-value-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6 3 2.5v15L12 21l9-3.5v-15L12 6Z"></path><path d="M12 6v15M6.5 7.5 9 8.5m8.5-1-2.5 1"></path></svg></span>
+              <strong>Intelligence</strong>
+            </li>
+            <li class="future-value">
+              <span class="future-value-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5l8-3Z"></path><path d="m8 12 2.5 2.5L16 9"></path></svg></span>
+              <strong>Integrity</strong>
+            </li>
+            <li class="future-value">
+              <span class="future-value-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4"></circle><path d="M12 3v5m9 4h-5m-4 9v-5m-9-4h5"></path></svg></span>
+              <strong>Discipline</strong>
+            </li>
+            <li class="future-value">
+              <span class="future-value-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.8 8.6c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.6 4.6 0 0 1 12 6.2a4.6 4.6 0 0 1 8.8 2.4Z"></path><path d="m8.5 12 2.2 2.2 4.8-5"></path></svg></span>
+              <strong>Good Character</strong>
+            </li>
+            <li class="future-value">
+              <span class="future-value-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4m-5-6.5A7 7 0 1 1 15 14c-.8.6-1 1.2-1 2H10c0-.8-.2-1.4-1-2Z"></path><path d="M12 4v2m-5.7.3 1.4 1.4m8.6 0 1.4-1.4"></path></svg></span>
+              <strong>Creativity</strong>
+            </li>
+            <li class="future-value">
+              <span class="future-value-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v3m0 14v3M4.9 4.9 7 7m10 10 2.1 2.1M2 12h3m14 0h3M4.9 19.1 7 17m10-10 2.1-2.1"></path><circle cx="12" cy="12" r="5"></circle><path d="m10 12 1.3 1.3L14.5 10"></path></svg></span>
+              <strong>Innovation</strong>
+            </li>
+            <li class="future-value">
+              <span class="future-value-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h10v4a5 5 0 0 1-10 0V3Zm5 9v5m-4 4h8m-6-4h4"></path><path d="M7 5H4v2a4 4 0 0 0 4 4m9-6h3v2a4 4 0 0 1-4 4"></path></svg></span>
+              <strong>Hard Work &amp; Excellence</strong>
+            </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admissions-opportunities" id="admissions-opportunities">
+      <div class="container admissions-opportunities-grid">
+        <div class="admissions-collage" role="group" aria-label="Dedivine Star learners in school activities">
+          <img class="admissions-photo admissions-photo--main" src="images/FB-IMG-1796926474966.jpg" alt="School children taking part in a creative activity" loading="lazy">
+          <img class="admissions-photo admissions-photo--detail" src="images/FB-IMG-1796926340497.jpg" alt="Pupils participating in a group learning activity" loading="lazy">
+          <img class="admissions-photo admissions-photo--round" src="images/573063181_1369175018245303_5389915948680357779_n.jpg" alt="Pupils sharing a moment together at school" loading="lazy">
+        </div>
+        <div class="opportunity-copy">
+          <span class="eyebrow">Join our community</span>
+          <h2>Admissions &amp; Opportunities</h2>
+          <p>Join the Dedivine Star community. We provide Nursery, Primary and Secondary education rooted in academic growth, creativity, character and our motto, Intelligence and Integrity. Contact us to ask about available classes, admission requirements or arranging a school visit.</p>
+          <div class="opportunity-actions">
+            <a class="button" href="#contact">Enquire About Admissions</a>
+            <a class="button button--outline" href="https://www.google.com/maps/search/?api=1&amp;query=26+Illorin+Street%2C+Fegge%2C+Onitsha%2C+Anambra+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">Plan a School Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-school">
+          <div class="footer-brand"><img src="images/logo.jpg" alt="Dedivine Star Kids Schools crest"><span>Dedivine Star Kids Schools</span></div>
+          <p>Nursery, Primary and Secondary education, guided by Intelligence and Integrity.</p>
+          <div class="footer-contact-details">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=26+Illorin+Street%2C+Fegge%2C+Onitsha%2C+Anambra+State%2C+Nigeria" target="_blank" rel="noopener noreferrer">26 Illorin Street, Fegge, Onitsha</a>
+            <a href="tel:+2347031088415">0703 108 8415</a>
+            <a href="mailto:info@dedivinestarkidschools.com">info@dedivinestarkidschools.com</a>
+          </div>
+        </div>
+        <div>
+          <h2>Schools</h2>
+          <nav class="footer-links" aria-label="School levels">
+            <a href="schools.html#nursery">Nursery</a>
+            <a href="schools.html#primary">Primary</a>
+            <a href="schools.html#secondary">Secondary</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Quick Links</h2>
+          <nav class="footer-links" aria-label="Quick links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="academics.html">Academics</a>
+            <a href="admissions.html">Admissions</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Connect</h2>
+          <form class="footer-contact-form" id="enquiry-form">
+            <input id="contact-name" name="name" autocomplete="name" placeholder="Name" aria-label="Name" required>
+            <input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone no." aria-label="Phone number" required>
+            <textarea id="contact-message" name="message" placeholder="Message" aria-label="Message"></textarea>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Dedivine Star Kids Schools. All rights reserved.</p>
+        <p>Home of Creativity and Innovation</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const closeMenuButtons = mobileMenu.querySelectorAll("[data-close-menu]");
+    const searchToggle = document.querySelector(".header-search");
+    const searchPanel = document.getElementById("site-search-panel");
+    const searchInput = document.getElementById("site-search-input");
+    const heroSlides = Array.from(document.querySelectorAll(".hero-slide"));
+
+    function closeSearch() {
+      searchPanel.hidden = true;
+      searchToggle.setAttribute("aria-expanded", "false");
+    }
+
+    searchToggle.addEventListener("click", function () {
+      const open = searchPanel.hidden;
+      searchPanel.hidden = !open;
+      searchToggle.setAttribute("aria-expanded", String(open));
+      if (open) searchInput.focus();
+    });
+    searchInput.addEventListener("input", function () {
+      searchInput.setCustomValidity("");
+    });
+    searchPanel.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const query = searchInput.value.trim().toLocaleLowerCase();
+      const sections = Array.from(document.querySelectorAll("main section"));
+      const match = sections.find(function (section) {
+        return Array.from(section.querySelectorAll("h1, h2, h3")).some(function (heading) {
+          return heading.textContent.toLocaleLowerCase().includes(query);
+        });
+      }) || sections.find(function (section) {
+        return section.textContent.toLocaleLowerCase().includes(query);
+      });
+      if (!match) {
+        searchInput.setCustomValidity("No matching school information was found.");
+        searchInput.reportValidity();
+        return;
+      }
+      closeSearch();
+      match.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && heroSlides.length > 1) {
+      let activeSlide = 0;
+      window.setInterval(function () {
+        if (document.hidden) return;
+        heroSlides[activeSlide].classList.remove("is-active");
+        activeSlide = (activeSlide + 1) % heroSlides.length;
+        heroSlides[activeSlide].classList.add("is-active");
+      }, 6000);
+    }
+
+    const updatesCarousel = document.getElementById("updates-carousel");
+    const updatesSlides = Array.from(updatesCarousel.querySelectorAll(".updates-slide"));
+    const updatesDots = Array.from(updatesCarousel.querySelectorAll(".updates-dot"));
+    let activeUpdate = 0;
+
+    function showUpdate(index) {
+      activeUpdate = (index + updatesSlides.length) % updatesSlides.length;
+      updatesSlides.forEach(function (slide, slideIndex) {
+        const isActive = slideIndex === activeUpdate;
+        slide.classList.toggle("is-active", isActive);
+        slide.setAttribute("aria-hidden", String(!isActive));
+        updatesDots[slideIndex].setAttribute("aria-current", String(isActive));
+      });
+    }
+
+    updatesCarousel.querySelector(".updates-arrow--previous").addEventListener("click", function () {
+      showUpdate(activeUpdate - 1);
+    });
+    updatesCarousel.querySelector(".updates-arrow--next").addEventListener("click", function () {
+      showUpdate(activeUpdate + 1);
+    });
+    updatesDots.forEach(function (dot, index) {
+      dot.addEventListener("click", function () { showUpdate(index); });
+    });
+
+    let updatesPointerOver = false;
+    let updatesHasFocus = false;
+    updatesCarousel.addEventListener("mouseenter", function () { updatesPointerOver = true; });
+    updatesCarousel.addEventListener("mouseleave", function () { updatesPointerOver = false; });
+    updatesCarousel.addEventListener("focusin", function () { updatesHasFocus = true; });
+    updatesCarousel.addEventListener("focusout", function (event) {
+      if (!updatesCarousel.contains(event.relatedTarget)) updatesHasFocus = false;
+    });
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && updatesSlides.length > 1) {
+      window.setInterval(function () {
+        if (document.hidden || updatesPointerOver || updatesHasFocus) return;
+        showUpdate(activeUpdate + 1);
+      }, 6000);
+    }
+
+    const futureValues = document.querySelector(".future-values");
+    const futureMarquee = document.querySelector(".future-marquee");
+    const futureTrack = document.querySelector(".future-track");
+    const futureMotionToggle = document.querySelector(".future-motion-toggle");
+    if (futureValues && futureMarquee && futureTrack && futureMotionToggle) {
+      Array.from(futureTrack.children).forEach(function (value) {
+        const duplicate = value.cloneNode(true);
+        duplicate.setAttribute("aria-hidden", "true");
+        futureTrack.appendChild(duplicate);
+      });
+      futureMarquee.classList.add("is-looping");
+      futureTrack.classList.add("is-looping");
+      futureMotionToggle.addEventListener("click", function () {
+        const isPaused = futureValues.classList.toggle("is-paused");
+        futureMotionToggle.setAttribute("aria-pressed", String(isPaused));
+        futureMotionToggle.textContent = isPaused ? "Resume motion" : "Pause motion";
+      });
+      futureValues.classList.add("is-enhanced");
+    }
+
+    function setMobileMenu(open) {
+      mobileMenu.classList.toggle("is-open", open);
+      mobileMenu.setAttribute("aria-hidden", String(!open));
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+      document.body.classList.toggle("menu-open", open);
+    }
+
+    menuToggle.addEventListener("click", function () {
+      setMobileMenu(!mobileMenu.classList.contains("is-open"));
+    });
+    closeMenuButtons.forEach(function (button) {
+      button.addEventListener("click", function () { setMobileMenu(false); });
+    });
+    mobileMenu.querySelectorAll("[data-menu-link]").forEach(function (link) {
+      link.addEventListener("click", function () { setMobileMenu(false); });
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && mobileMenu.classList.contains("is-open")) {
+        setMobileMenu(false);
+        menuToggle.focus();
+      } else if (event.key === "Escape" && !searchPanel.hidden) {
+        closeSearch();
+        searchToggle.focus();
+      }
+    });
+    document.addEventListener("click", function (event) {
+      if (!searchPanel.hidden && !event.target.closest(".header-inner")) closeSearch();
+    });
+
+    document.querySelectorAll(".nav-trigger").forEach(function (trigger) {
+      trigger.addEventListener("click", function () {
+        const dropdown = trigger.closest(".dropdown");
+        const isOpen = trigger.getAttribute("aria-expanded") === "true";
+        document.querySelectorAll(".nav-trigger").forEach(function (otherTrigger) {
+          otherTrigger.setAttribute("aria-expanded", "false");
+          otherTrigger.closest(".dropdown").classList.remove("is-open");
+        });
+        if (!isOpen) {
+          trigger.setAttribute("aria-expanded", "true");
+          dropdown.classList.add("is-open");
+        }
+      });
+    });
+    document.addEventListener("click", function (event) {
+      if (!event.target.closest(".dropdown")) {
+        document.querySelectorAll(".nav-trigger").forEach(function (trigger) {
+          trigger.setAttribute("aria-expanded", "false");
+          trigger.closest(".dropdown").classList.remove("is-open");
+        });
+      }
+    });
+
+    document.getElementById("enquiry-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const data = new FormData(form);
+      const message = [
+        "Hello Dedivine Star Kids Schools, I would like to make an enquiry.",
+        "Name: " + data.get("name"),
+        "Phone: " + data.get("phone"),
+        data.get("message") ? "Message: " + data.get("message") : ""
+      ].filter(Boolean).join("\n");
+      window.open("https://wa.me/2347031088415?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
