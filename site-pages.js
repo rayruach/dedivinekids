@@ -179,6 +179,73 @@ if (schoolTabList) {
   });
 }
 
+const galleryGrid = document.querySelector(".gallery-grid");
+const galleryLightbox = document.querySelector(".gallery-lightbox");
+if (galleryGrid && galleryLightbox) {
+  const galleryItems = Array.from(galleryGrid.querySelectorAll(".gallery-item"));
+  const galleryFilters = Array.from(document.querySelectorAll("[data-gallery-filter]"));
+  const lightboxImage = galleryLightbox.querySelector(".gallery-lightbox-image img");
+  const lightboxCaption = document.getElementById("gallery-lightbox-caption");
+  let activeGalleryItems = [];
+  let activeGalleryIndex = 0;
+
+  function updateGalleryFilter(category) {
+    galleryItems.forEach(function (item) {
+      item.hidden = category !== "all" && item.dataset.galleryCategory !== category;
+    });
+    galleryFilters.forEach(function (filter) {
+      const selected = filter.dataset.galleryFilter === category;
+      filter.classList.toggle("is-active", selected);
+      filter.setAttribute("aria-pressed", String(selected));
+    });
+  }
+
+  function showGalleryPhoto(index) {
+    activeGalleryIndex = (index + activeGalleryItems.length) % activeGalleryItems.length;
+    const item = activeGalleryItems[activeGalleryIndex];
+    const image = item.querySelector(".gallery-open img");
+    lightboxImage.src = image.currentSrc || image.src;
+    lightboxImage.alt = image.alt;
+    lightboxCaption.textContent = item.querySelector("figcaption").textContent.trim();
+  }
+
+  galleryFilters.forEach(function (filter) {
+    filter.addEventListener("click", function () {
+      updateGalleryFilter(filter.dataset.galleryFilter);
+    });
+  });
+
+  document.querySelectorAll("[data-gallery-count]").forEach(function (count) {
+    const category = count.dataset.galleryCount;
+    const total = category === "all" ? galleryItems.length : galleryItems.filter(function (item) {
+      return item.dataset.galleryCategory === category;
+    }).length;
+    count.textContent = String(total);
+  });
+
+  galleryGrid.querySelectorAll(".gallery-open").forEach(function (button) {
+    button.addEventListener("click", function () {
+      activeGalleryItems = galleryItems.filter(function (item) { return !item.hidden; });
+      const item = button.closest(".gallery-item");
+      showGalleryPhoto(activeGalleryItems.indexOf(item));
+      galleryLightbox.showModal();
+    });
+  });
+
+  galleryLightbox.querySelector(".gallery-lightbox-close").addEventListener("click", function () {
+    galleryLightbox.close();
+  });
+  galleryLightbox.querySelector("[data-gallery-previous]").addEventListener("click", function () {
+    showGalleryPhoto(activeGalleryIndex - 1);
+  });
+  galleryLightbox.querySelector("[data-gallery-next]").addEventListener("click", function () {
+    showGalleryPhoto(activeGalleryIndex + 1);
+  });
+  galleryLightbox.addEventListener("click", function (event) {
+    if (event.target === galleryLightbox) galleryLightbox.close();
+  });
+}
+
 const year = document.getElementById("current-year");
 if (year) year.textContent = String(new Date().getFullYear());
 

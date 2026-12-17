@@ -43,28 +43,59 @@
   </div>
 
   <main>
-    <section class="page-hero"><div class="academics-motifs" aria-hidden="true"><span class="motif motif--plus">+</span><span class="motif motif--multiply">×</span><span class="motif motif--divide">÷</span><span class="motif motif--plus-small">+</span><i class="motif-circle motif-circle--large"></i><i class="motif-circle motif-circle--small"></i></div><div class="container academics-hero-content"><span class="page-kicker">School gallery</span><h1>A glimpse of life at Dedivine Star.</h1><p>Explore moments from our school community and the learning experiences that help children grow in creativity, confidence and character.</p><div class="hero-actions"><a class="button" href="academics.html">Explore our schools</a><a class="button button--outline" href="contact.html">Plan a visit</a></div></div></section>
-    <section class="page-section" aria-label="School photographs">
-      <div class="container">
-        <div class="page-heading"><span class="section-label">Life at our school</span><h2>Learning, participating and growing together</h2><p>These photographs are from the school image collection. Contact us if you would like to learn more about the activities shown.</p></div>
-        <div class="gallery-grid">
-          <figure class="gallery-item"><img src="images/573063181_1369175018245303_5389915948680357779_n.jpg" alt="A moment from life at Dedivine Star Kids Schools" loading="lazy"><figcaption>Our school community</figcaption></figure>
-          <figure class="gallery-item"><img src="images/573072959_1369174551578683_8968415032215771640_n.jpg" alt="Learners at Dedivine Star Kids Schools" loading="lazy"><figcaption>Learning together</figcaption></figure>
-          <figure class="gallery-item"><img src="images/574034320_1369174954911976_5965972961967112656_n.jpg" alt="A school activity at Dedivine Star Kids Schools" loading="lazy"><figcaption>School activities</figcaption></figure>
-          <figure class="gallery-item"><img src="images/656647045_1488573469638790_4795012059958864705_n.jpg" alt="School life at Dedivine Star Kids Schools" loading="lazy"><figcaption>Growing in confidence</figcaption></figure>
-          <figure class="gallery-item"><img src="images/847835281_1667581371737998_6445883013611473447_n.jpg" alt="Learners taking part in school life" loading="lazy"><figcaption>Discovering new interests</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926340497.jpg" alt="A photograph from the Dedivine Star school community" loading="lazy"><figcaption>Creativity and participation</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926440510.jpg" alt="Learners in a school setting" loading="lazy"><figcaption>Learning experiences</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926474966.jpg" alt="Learners participating in a school activity" loading="lazy"><figcaption>Working together</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926531218.jpg" alt="A moment from a school programme" loading="lazy"><figcaption>School programmes</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926556433.jpg" alt="A school community moment" loading="lazy"><figcaption>Community moments</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926615313.jpg" alt="Learners at a school event" loading="lazy"><figcaption>Celebrating school life</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926680885.jpg" alt="An activity at Dedivine Star Kids Schools" loading="lazy"><figcaption>Creativity and innovation</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926856402.jpg" alt="School life at Dedivine Star" loading="lazy"><figcaption>Growing together</figcaption></figure>
-          <figure class="gallery-item"><img src="images/FB-IMG-1796926874331.jpg" alt="Learners from the Dedivine Star school community" loading="lazy"><figcaption>Our learners</figcaption></figure>
+    <section class="page-hero gallery-hero">
+      <div class="academics-motifs" aria-hidden="true"><span class="motif motif--plus">+</span><span class="motif motif--multiply">×</span><span class="motif motif--divide">÷</span><span class="motif motif--plus-small">+</span><i class="motif-circle motif-circle--large"></i><i class="motif-circle motif-circle--small"></i></div>
+      <div class="container gallery-hero-layout">
+        <div class="gallery-hero-copy">
+          <span class="page-kicker">School gallery · Life in every frame</span>
+          <h1>A glimpse of life at Dedivine Star.</h1>
+          <p>From shared discoveries to spirited games, explore the moments that make our school community special.</p>
+          <div class="hero-actions"><a class="button" href="#school-gallery">Explore the gallery <span aria-hidden="true">↓</span></a><a class="button button--outline" href="contact.html">Plan a visit</a></div>
+        </div>
+        <div class="gallery-hero-showcase" aria-label="Highlights from secondary school life">
+          <figure class="gallery-hero-photo gallery-hero-photo--main"><img src="images/sec1%20(4).jpg" alt="Secondary students playing football together at school"><figcaption>Move, play, belong</figcaption></figure>
+          <figure class="gallery-hero-photo gallery-hero-photo--top"><img src="images/sec1%20(1).jpg" alt="Secondary students gathered around a board game"><figcaption>Think together</figcaption></figure>
+          <span class="gallery-hero-stamp"><strong>Every day</strong><span>is a chance to grow</span></span>
         </div>
       </div>
     </section>
+    <section class="page-section" aria-label="School photographs">
+      <div class="container" id="school-gallery">
+        <div class="page-heading gallery-heading"><span class="section-label">Life at our school</span><h2>Learning, participating and growing together</h2><p>Explore school life across our community, or take a closer look at our secondary students.</p></div>
+        <div class="gallery-toolbar">
+          <div class="gallery-filters" role="group" aria-label="Filter gallery photos">
+            <button class="gallery-filter is-active" type="button" data-gallery-filter="all" aria-pressed="true">All moments <span data-gallery-count="all"></span></button>
+            <button class="gallery-filter" type="button" data-gallery-filter="secondary" aria-pressed="false">Secondary school <span data-gallery-count="secondary"></span></button>
+          </div>
+          <p class="gallery-hint"><span aria-hidden="true">↗</span> Select a photo to view it larger</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Our school community photo larger"><img src="images/573063181_1369175018245303_5389915948680357779_n.jpg" alt="A moment from life at Dedivine Star Kids Schools" loading="lazy"></button><figcaption>Our school community</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Learning together photo larger"><img src="images/573072959_1369174551578683_8968415032215771640_n.jpg" alt="Learners at Dedivine Star Kids Schools" loading="lazy"></button><figcaption>Learning together</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View School activities photo larger"><img src="images/574034320_1369174954911976_5965972961967112656_n.jpg" alt="A school activity at Dedivine Star Kids Schools" loading="lazy"></button><figcaption>School activities</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Growing in confidence photo larger"><img src="images/656647045_1488573469638790_4795012059958864705_n.jpg" alt="School life at Dedivine Star Kids Schools" loading="lazy"></button><figcaption>Growing in confidence</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Discovering new interests photo larger"><img src="images/847835281_1667581371737998_6445883013611473447_n.jpg" alt="Learners taking part in school life" loading="lazy"></button><figcaption>Discovering new interests</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Creativity and participation photo larger"><img src="images/FB-IMG-1796926340497.jpg" alt="A photograph from the Dedivine Star school community" loading="lazy"></button><figcaption>Creativity and participation</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Learning experiences photo larger"><img src="images/FB-IMG-1796926440510.jpg" alt="Learners in a school setting" loading="lazy"></button><figcaption>Learning experiences</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Working together photo larger"><img src="images/FB-IMG-1796926474966.jpg" alt="Learners participating in a school activity" loading="lazy"></button><figcaption>Working together</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View School programmes photo larger"><img src="images/FB-IMG-1796926531218.jpg" alt="A moment from a school programme" loading="lazy"></button><figcaption>School programmes</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Community moments photo larger"><img src="images/FB-IMG-1796926556433.jpg" alt="A school community moment" loading="lazy"></button><figcaption>Community moments</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Celebrating school life photo larger"><img src="images/FB-IMG-1796926615313.jpg" alt="Learners at a school event" loading="lazy"></button><figcaption>Celebrating school life</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Creativity and innovation photo larger"><img src="images/FB-IMG-1796926680885.jpg" alt="An activity at Dedivine Star Kids Schools" loading="lazy"></button><figcaption>Creativity and innovation</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Growing together photo larger"><img src="images/FB-IMG-1796926856402.jpg" alt="School life at Dedivine Star" loading="lazy"></button><figcaption>Growing together</figcaption></figure>
+          <figure class="gallery-item" data-gallery-category="school"><button class="gallery-open" type="button" aria-label="View Our learners photo larger"><img src="images/FB-IMG-1796926874331.jpg" alt="Learners from the Dedivine Star school community" loading="lazy"></button><figcaption>Our learners</figcaption></figure>
+          <figure class="gallery-item gallery-item--secondary" data-gallery-category="secondary"><button class="gallery-open" type="button" aria-label="View secondary students sharing a board game photo larger"><img src="images/sec1%20(1).jpg" alt="Secondary students gathered around a board game" loading="lazy"><span class="gallery-level">Secondary</span></button><figcaption>Thinking and playing together</figcaption></figure>
+          <figure class="gallery-item gallery-item--secondary" data-gallery-category="secondary"><button class="gallery-open" type="button" aria-label="View secondary students collaborating on an activity photo larger"><img src="images/sec1%20(2).jpg" alt="Secondary students collaborating during a school activity" loading="lazy"><span class="gallery-level">Secondary</span></button><figcaption>Learning through collaboration</figcaption></figure>
+          <figure class="gallery-item gallery-item--secondary" data-gallery-category="secondary"><button class="gallery-open" type="button" aria-label="View secondary students enjoying a board game photo larger"><img src="images/sec1%20(3).jpg" alt="Secondary students enjoying a board game together" loading="lazy"><span class="gallery-level">Secondary</span></button><figcaption>Building friendships through play</figcaption></figure>
+          <figure class="gallery-item gallery-item--secondary" data-gallery-category="secondary"><button class="gallery-open" type="button" aria-label="View secondary students playing football photo larger"><img src="images/sec1%20(4).jpg" alt="Secondary students playing football on the school grounds" loading="lazy"><span class="gallery-level">Secondary</span></button><figcaption>Team spirit on the school grounds</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <dialog class="gallery-lightbox" aria-label="Photo viewer">
+      <button class="gallery-lightbox-close" type="button" aria-label="Close photo viewer">×</button>
+      <div class="gallery-lightbox-image"><img src="" alt=""></div>
+      <div class="gallery-lightbox-footer"><p id="gallery-lightbox-caption"></p><div class="gallery-lightbox-nav"><button type="button" data-gallery-previous aria-label="Previous photo">←</button><button type="button" data-gallery-next aria-label="Next photo">→</button></div></div>
+    </dialog>
     <section class="page-section page-section--soft"><div class="container callout"><h2>Want to see the school in person?</h2><p>Contact us to arrange a visit to Dedivine Star Kids Schools in Fegge, Onitsha.</p><a class="button" href="contact.html">Get in touch <span aria-hidden="true">→</span></a></div></section>
   </main>
 
